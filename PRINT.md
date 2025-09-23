@@ -1,4 +1,4 @@
-`PRINT` in `DART`
+## Basics
 
 * `print` statement is closed in `()` brackets.
 
@@ -25,6 +25,7 @@ main() {
   print(A); }
   /// Outputs 6
 ```
+## Usage With Lists
 
 * `print` statement can be used to print a `list` when inserted `()`
 
@@ -49,6 +50,7 @@ main() {
   print(LIST[1]); }
   /// Outputs 5
 ```
+## Usage With Dictionaries [!NOTE!]
 
 >[!WARNING]
 > `print` statement can't be used to print a `dictionary` when inserted `{}`
