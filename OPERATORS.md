@@ -76,11 +76,48 @@ print(a) //Returns 6
 
 ### NOT Equal !=
 
-```DART;
+```DART
 var a = 5;
 print(a != 4);
 // Returns true
 
 ```
 
+### And &&
 
+```DART
+var a = 5;
+var b = 5;
+
+if (a == 5 && b == 5) {
+   print("True");
+   /// Returns True
+}
+
+```
+
+### Or ||
+
+```DART
+var a = 5;
+var b = 5;
+
+if (a == 5 || b == 5) {
+   print("True");
+   /// Returns True
+}
+
+```
+### If null ??
+
+>[!NOTE]
+> Example sourced from: [dart.dev](https://dart.dev/null-safety/understanding-null-safety)
+```DART
+// Using null safety:
+String checkList(List<Object> list) {
+  if (list?.isEmpty ?? false) {
+    return 'Got nothing';
+  }
+  return 'Got something';
+}
+```
