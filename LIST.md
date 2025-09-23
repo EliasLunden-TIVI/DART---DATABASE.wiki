@@ -30,3 +30,10 @@ Print(IndexList[5])
 /// Returns 5
 ```
 
+* Lists in Dart can have mixed datatypes
+
+```DART
+List = ["Apple", 600, 3.141]
+Print(IndexList[2])
+/// Returns 3.141
+```
