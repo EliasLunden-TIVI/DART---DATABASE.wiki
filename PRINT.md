@@ -2,7 +2,9 @@
 
 * `print` statement is closed in `()` brackets.
 
-* `print` statement is used to print strings when in `("")` or `('')`
+## Usage with STR values
+
+* `print` statement is used to print `STR` values when in `("")` or `('')`
 
 **Example**
 
@@ -12,6 +14,29 @@ main() {
   print('Hello World!'); }
   /// Outputs Hello World!
 ```
+## Usage with INT values
+
+* `print` statement is used to print `INT` values when in `("")` or `('')`
+
+**Example**
+
+```DART
+
+main() {
+  print(8); }
+  /// Outputs 8
+```
+
+* `print` statement can be used to perform `INT` calculations
+
+```DART
+
+main() {
+  print(5 + 2 - 1); }
+  /// Outputs 6
+```
+
+## Usage with variables
 
 * `print` statement can be used to print a `variable` when inserted `()`
 
