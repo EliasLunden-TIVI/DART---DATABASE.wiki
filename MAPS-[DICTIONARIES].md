@@ -36,7 +36,7 @@ void main() {
 }
 ```
 * Keys can be used as a value like any other variable. 
-* Keys can contain `INT`, `FLOAT`, `STR` And `Bool` values.
+* Keys can contain `INT`, `FLOAT`, `STR`, `Bool` And `List` values.
 * Keys themselves must be in `STR` form!
 ``` DART
 void main() {
