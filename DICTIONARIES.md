@@ -1,3 +1,5 @@
+## Basics
+
 >[!WARNING]
 > This page is work in progress and MAY have wrong or incorrect information
 
@@ -16,6 +18,8 @@ void main() {
   };
 }
 ```
+
+## Selection
 
 * A `Key` can be used as a selection term. I:E selecting a specific value from the dictionarry for a PRINT function.
 
