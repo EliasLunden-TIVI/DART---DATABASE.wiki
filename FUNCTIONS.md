@@ -1,4 +1,4 @@
-## Creation
+## Basics
 
 * A `Function` can be created by the following formula:
 
