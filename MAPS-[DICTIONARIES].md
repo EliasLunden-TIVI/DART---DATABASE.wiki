@@ -3,9 +3,9 @@
 >[!WARNING]
 > This page is work in progress and MAY have wrong or incorrect information
 
-* Similary to `Lists`, `Dictionaries` can contain multiple values
+* Similary to `Lists`, `MAPS` can contain multiple values
 
-* A majour feature that seperates `Dictionaries` from `Lists` are `Keys` which allow assigning variables to unlocking variables..
+* A majour feature that seperates `MAP` from `Lists` are `Keys` which allow assigning variables to unlocking variables..
  
 **EXAMPLE**
 
